@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <!--
   =====================================================================
@@ -38,7 +39,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- ✏️ TROQUE: o texto que aparece na aba do navegador. -->
-  <title>Eu curto astronomia</title>
+  <title>Paraguai Company | Além do Imaginável</title>
 
   <style>
     /*
@@ -65,7 +66,7 @@
          Aqui é um degradê (uma cor virando outra) de cima para baixo.
          Quer uma cor só? Apague a linha de baixo e escreva, por exemplo:
          background: #1b1b3a;                                          */
-      background: linear-gradient(#1b1b3a, #4b2a6b);
+      background: linear-gradient(135deg, #101820, #192b32, #263b3b);
 
       /* ✏️ TROQUE: o tipo de letra do site todo.
          Experimente: Verdana, Georgia, "Courier New", "Comic Sans MS",
@@ -88,69 +89,87 @@
     /* ----- O CARTÃO (a caixa clara no meio, com o conteúdo) ----- */
     main {
       /* ✏️ TROQUE: a cor do cartão. */
-      background: #fff8e7;
+      background: #f4eee4;
 
       /* ✏️ TROQUE: a cor do texto. */
-      color: #2b2250;
+      color: #28332f;
 
       /* Espaço entre a borda do cartão e o texto de dentro. */
-      padding: 32px 24px;
+      padding: 42px 32px;
 
       /* ✏️ TROQUE: o quanto os cantos são arredondados.
          0px = cantos retos · 40px = bem redondinho.                    */
-      border-radius: 24px;
+      border-radius: 22px;
 
       /* Largura máxima do cartão. No celular ele encolhe sozinho. */
-      max-width: 640px;
+      max-width: 680px;
 
       /* "auto" nas laterais centraliza o cartão na tela. */
       margin: 24px auto;
 
       /* Espaço entre as linhas de texto (deixa mais fácil de ler). */
-      line-height: 1.5;
+      line-height: 1.7;
+
+      /* Sombra para dar profundidade ao cartão. */
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+
+      /* Uma linha discreta ao redor do cartão. */
+      border: 1px solid rgba(255, 255, 255, 0.3);
     }
 
 
     /* ----- O EMOJI GRANDE lá em cima ----- */
     .emoji {
       /* ✏️ TROQUE: o tamanho do emoji. */
-      font-size: 80px;
+      font-size: 72px;
       text-align: center;
       margin: 0;
+      filter: drop-shadow(0 5px 8px rgba(0, 0, 0, 0.15));
     }
 
 
     /* ----- O TÍTULO PRINCIPAL (h1) ----- */
     h1 {
       /* ✏️ TROQUE: a cor do título. */
-      color: #ff7a59;
+      color: #a47c3c;
 
       /* ✏️ TROQUE: o tamanho do título. */
-      font-size: 40px;
+      font-size: 42px;
 
       /* center = no meio · left = à esquerda · right = à direita */
       text-align: center;
-      margin: 8px 0 16px;
+      margin: 8px 0 10px;
 
       /* Linhas mais juntinhas quando o título quebra (no celular). */
       line-height: 1.2;
+      letter-spacing: 1px;
     }
 
 
     /* ----- OS PARÁGRAFOS (p) ----- */
     p {
       /* ✏️ TROQUE: o tamanho das letras do texto. */
-      font-size: 20px;
+      font-size: 18px;
+    }
+
+    /* ----- A FRASE PEQUENA ABAIXO DO TÍTULO ----- */
+    .descricao {
+      text-align: center;
+      color: #7c8179;
+      font-size: 15px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 30px;
     }
 
 
     /* ----- OS SUBTÍTULOS ("3 coisas que eu curto", "Quero aprender") ----- */
     .subtitulo {
       /* ✏️ TROQUE: a cor dos subtítulos. */
-      color: #6b3fa0;
-      font-size: 24px;
+      color: #a47c3c;
+      font-size: 23px;
       font-weight: bold;
-      margin: 32px 0 12px;
+      margin: 34px 0 12px;
     }
 
 
@@ -159,30 +178,84 @@
       /* Tira as bolinhas da lista: os emojis já fazem esse papel. */
       list-style: none;
       padding: 0;
+      margin-top: 16px;
     }
 
 
     /* ----- CADA ITEM DA LISTA (li) ----- */
     li {
       /* ✏️ TROQUE: a cor da caixinha de cada item. */
-      background: #ffe3c2;
+      background: #eae2d5;
+      border-left: 4px solid #b28b50;
 
-      font-size: 20px;
-      padding: 12px 16px;
-      border-radius: 12px;
+      font-size: 17px;
+      padding: 16px 18px;
+      border-radius: 10px;
 
       /* Espaço entre um item e outro. */
-      margin-bottom: 10px;
+      margin-bottom: 12px;
+
+      /* Animação suave ao passar o mouse. */
+      transition: 0.25s;
+    }
+
+    li:hover {
+      background: #e1d5c3;
+      transform: translateX(5px);
+    }
+
+    a {
+  color: inherit;           /* Usa a cor do texto */
+  text-decoration: none;    /* Remove o sublinhado */
+  }
+    a:hover {
+  color: #a47c3c;
+  text-decoration: underline;
+  }
+
+
+    /* ----- O TEXTO DE DESTAQUE ----- */
+    .destaque {
+      background: #eae2d5;
+      padding: 18px 20px;
+      border-radius: 12px;
+      border-left: 4px solid #a47c3c;
     }
 
 
     /* ----- O RODAPÉ (a linha pequena no final) ----- */
     .rodape {
-      font-size: 16px;
+      font-size: 13px;
       text-align: center;
-      opacity: 0.7;  /* deixa o texto um pouco mais clarinho */
-      margin-top: 32px;
+      color: #85877e;
+      margin-top: 40px;
+      letter-spacing: 1px;
     }
+
+
+    /* ----- ADAPTAÇÃO PARA CELULARES ----- */
+    @media (max-width: 480px) {
+      main {
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+
+      .emoji {
+        font-size: 60px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      .subtitulo {
+        font-size: 21px;
+      }
+    }
+
   </style>
 </head>
 
@@ -205,39 +278,91 @@
 
     <!-- ✏️ TROQUE: o emoji que combina com o seu interesse.
          No Windows, aperte a tecla Windows + ponto (.) para abrir os emojis. -->
-    <p class="emoji">🔭</p>
+    <p class="emoji">🏛️</p>
 
     <!-- ✏️ TROQUE: o título do seu site. <h1> é o título principal. -->
-    <h1>Eu curto astronomia</h1>
+    <h1>Paraguai Company</h1>
+
+    <!-- Frase de identidade da empresa. -->
+    <p class="descricao">Além do Plausível</p>
 
     <!-- ✏️ TROQUE: uma ou duas frases contando sobre o seu interesse. -->
     <p>
-      Eu adoro olhar o céu à noite. Gosto de descobrir
-      o nome das estrelas e de imaginar como seria viajar até outro planeta.
+      Não somos apenas uma empresa. Somos uma ideia, uma presença e uma solução.
+      Atuamos onde os problemas aparecem e enxergamos oportunidades onde ninguém
+      mais consegue ver. Nosso compromisso é transformar possibilidades em
+      realidade. Afinal, enquanto você pensa no futuro, nós já estamos nele. 👁️
     </p>
 
     <!-- ✏️ TROQUE: o subtítulo da lista. -->
-    <p class="subtitulo">3 coisas que eu curto</p>
+    <p class="subtitulo">Nossos principais feitos</p>
 
     <!-- <ul> é uma lista. Cada <li> é um item dela.
          ✏️ TROQUE o texto de cada item. Quer mais um item?
          Copie uma linha inteira de <li> até </li> e cole embaixo. -->
     <ul>
-      <li>🪐 Ver os anéis de Saturno no telescópio</li>
-      <li>🌑 Acompanhar as fases da Lua</li>
-      <li>🚀 Assistir a lançamentos de foguetes ao vivo</li>
+      <li>🌕 Criação do cenario da primeira visita a Lua.</li>
+      <li>📙 Tradução dos enigmas do códices de Leonardo da Vinci.</li>
+      <li>🧠 ዕጎኗጎፕቿ ልረኗዐ ልዒሁጎ የልዪል ፕቿነፕልዪ ሁጠ ቿነፕጎረዐ ዕቿ ቻዐክፕቿ.</li>
     </ul>
 
+    
+<!-- Seção de arquivos visuais -->
+<p class="subtitulo">Nossos arquivos</p>
+
+<img
+  src="https://c.files.bbci.co.uk/1F2F/production/_108238970_plain.jpg"
+  alt="Planeta Terra Veridico"
+  style="width: 100%; border-radius: 14px; margin: 10px 0;"
+>
+
+<p>
+  A informação é a ferramenta mais poderosa
+  já criada. Nossos arquivos guardam registros
+  de descobertas que não querem que você saiba.
+</p>
+
+<p class="subtitulo">Acesso externo</p>
+
+<ul>
+  <li>
+    🌎 <a href="https://www.nasa.gov/"
+    target="_blank">NASA — Exploração espacial</a>
+  </li>
+
+  <li>
+    📜 <a href="https://fccc.org.br/"
+    target="_blank">Fundation Snake Coral — Parceiros, caso duvidas</a>
+  </li>
+
+  <li>
+    🧠 <a href="https://otherworlders.com/pt-br/aliens/reptilian-aliens/"
+    target="_blank">Library of Reptilians — Conhecimento</a>
+  </li>
+</ul>
+
     <!-- ✏️ TROQUE: mais uma parte do site, com um subtítulo e um texto. -->
-    <p class="subtitulo">Quero aprender</p>
+    <p class="subtitulo">Por que escolher a Paraguai Company?</p>
+
+    <p class="destaque">
+      Experiência, discrição e inovação são os pilares da nossa organização.
+      Trabalhamos com confiança, pensamos estrategicamente e agimos com precisão.
+      Nosso maior diferencial? Conhecemos possibilidades que você ainda não
+      imaginou. O próximo passo começa com você.
+    </p>
+
+    <!-- Uma frase final para dar personalidade à empresa. -->
+    <p class="subtitulo">Nossa filosofia</p>
+
     <p>
-      Um dia quero criar um aplicativo que mostra quais planetas
-      dá para ver no céu em cada noite.
+      Alguns criam perguntas. Outros procuram respostas.
+      Nós preferimos estar por trás dos dois.
+      <strong>Paraguai Company — sempre um passo à frente.</strong>
     </p>
 
     <!-- ✏️ TROQUE: o seu PRIMEIRO NOME ou um apelido. Também pode apagar.
          🔒 Nada de sobrenome, escola, cidade ou contato. -->
-    <p class="rodape">Feito com HTML e CSS por Astro ✨</p>
+    <p class="rodape">© Paraguai Company — Todos os direitos reservados.</p>
 
   </main>
 
